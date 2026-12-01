@@ -1,0 +1,4 @@
+Tus imágenes ya están en esta carpeta, incluidos logo.png y logo-horizontal.png.
+
+Para cambiar una imagen, reemplaza el archivo con el mismo nombre
+o cambia la ruta en js/datos.js.

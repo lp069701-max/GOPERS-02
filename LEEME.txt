@@ -1,0 +1,17 @@
+GOPERS - Cómo abrirlo en Visual Studio Code
+
+1. Descomprime el ZIP.
+2. En VS Code: Archivo > Abrir carpeta > elige "gopers-app".
+3. Copia tus imágenes en la carpeta img/ (ver img/NOMBRES-DE-IMAGENES.txt).
+4. Abre index.html con doble clic, o instala la extensión "Live Server"
+   y usa clic derecho > Open with Live Server.
+
+Archivos:
+  index.html        Estructura
+  css/estilos.css   Colores, degradados y diseño (colores al inicio, en :root)
+  js/datos.js       Imágenes, categorías, productos y precios
+  js/app.js         Pantallas e interactividad
+
+Es una simulación: los datos se guardan solo en tu navegador, no hay servidor,
+el ingreso no verifica contraseñas y no se cobra nada.
+Para volver a empezar: Perfil > Ajustes > Reiniciar la demostración.
